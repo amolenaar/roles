@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "roles"
-version = "1.0.0"
+version = "1.1.0"
 description = "Role based software development"
 authors = [
     "Arjan Molenaar <gaphor@gmail.com>"
@@ -30,7 +30,7 @@ classifiers = [
 [tool.poetry.dependencies]
 python = "^3.8"
 
-[tool.poetry.dev-dependencies]
+[tool.poetry.group.dev.dependencies]
 pytest = "^8.3"
 pytest-cov = "^5.0"
 
