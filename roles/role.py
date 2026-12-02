@@ -135,7 +135,15 @@ def adapter(rolecls, subj):
     return newsubj
 
 
-EXCLUDED = ("__doc__", "__module__", "__dict__", "__weakref__", "__slots__")
+EXCLUDED = (
+    "__doc__",
+    "__module__",
+    "__dict__",
+    "__weakref__",
+    "__slots__",
+    "__static_attributes__",
+    "__firstlineno__",
+)
 
 
 @lru_cache(maxsize=None)
